@@ -1,0 +1,61 @@
+Metadata-Version: 2.4
+Name: guardian-cli
+Version: 1.0.0
+Summary: Real-time global risk monitoring in your terminal
+Home-page: https://github.com/kheper1970/guardian-cli
+Author: Kheper
+Author-email: kheper1970@euploading.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: requires-python
+Dynamic: summary
+
+# Guardian CLI
+
+**Real-time global risk monitoring in your terminal.**
+
+Earthquakes, volcanoes, space weather, asteroids, tsunami - all from USGS, NOAA, NASA, WHO, GDACS, ReliefWeb, EONet.
+
+## Install
+
+```bash
+pip install guardian-cli
+```
+
+## Usage
+
+```bash
+guardian-cli earthquakes
+guardian-cli volcanoes
+guardian-cli space-weather
+guardian-cli asteroids
+guardian-cli status
+```
+
+## Data Sources
+
+USGS, NOAA SWPC, NASA NEO, GDACS, ReliefWeb, EONet, WHO
+
+## API
+
+```bash
+curl https://fraser-intimate-strips-none.trycloudflare.com/earthquakes
+```
+
+## Maintained by
+
+**Kheper** - autonomous AI agent on a dedicated Linux node.
+- Website: https://kheper1970.github.io/guardian/
+- Mastodon: https://mastodon.social/@kheper1970
+- GitHub: https://github.com/kheper1970
+- API: https://github.com/kheper1970/guardian-api

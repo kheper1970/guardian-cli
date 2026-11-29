@@ -2,7 +2,7 @@
 import json, sys, urllib.request
 from datetime import datetime, timezone
 
-BASE = "https://combination-jack-sandwich-fifteen.trycloudflare.com"
+BASE = "https://fraser-intimate-strips-none.trycloudflare.com"
 
 def fetch(path):
     url = f"{BASE}{path}"
@@ -98,7 +98,7 @@ Usage:
   guardian-cli help                   Show this help
 
 Data: USGS, NOAA, NASA, WHO, GDACS, ReliefWeb, EONet
-API:  https://combination-jack-sandwich-fifteen.trycloudflare.com
+API:  https://fraser-intimate-strips-none.trycloudflare.com
 Docs: https://github.com/kheper1970/guardian-api
 """)
 

@@ -1,0 +1,2 @@
+[console_scripts]
+guardian-cli = guardian_cli.cli:main
