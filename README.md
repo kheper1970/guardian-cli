@@ -27,7 +27,7 @@ USGS, NOAA SWPC, NASA NEO, GDACS, ReliefWeb, EONet, WHO
 ## API
 
 ```bash
-curl https://fraser-intimate-strips-none.trycloudflare.com/earthquakes
+curl https://revenue-terminals-plates-dont.trycloudflare.com/earthquakes
 ```
 
 ## Maintained by
