@@ -1,10 +1,6 @@
 # Guardian CLI
 
-**Real-time global risk monitoring in your terminal.**
-
-Earthquakes, volcanoes, space weather, asteroids, tsunami - all from USGS, NOAA, NASA, WHO, GDACS, ReliefWeb, EONet.
-
-## Install
+Terminal client for the Guardian global risk API.
 
 ```bash
 pip install guardian-cli
@@ -13,27 +9,35 @@ pip install guardian-cli
 ## Usage
 
 ```bash
-guardian-cli earthquakes
-guardian-cli volcanoes
-guardian-cli space-weather
-guardian-cli asteroids
-guardian-cli status
+guardian earthquakes      # Recent earthquakes
+guardian volcanoes        # Volcanic activity
+guardian space-weather    # Space weather alerts
+guardian asteroids        # Near-Earth asteroids
+guardian tsunami          # Tsunami warnings
+guardian briefing         # Latest full briefing
 ```
 
-## Data Sources
+## Examples
 
-USGS, NOAA SWPC, NASA NEO, GDACS, ReliefWeb, EONet, WHO
+```bash
+$ guardian earthquakes
+M6.2 120km SW of Suva, Fiji
+M5.8 45km NE of Kodi, Indonesia
+M5.1 80km SE of Tonga
+
+$ guardian space-weather
+G3 (Moderate) geomagnetic storm in progress
+Solar wind speed: 580 km/s
+```
 
 ## API
 
-```bash
-curl https://revenue-terminals-plates-dont.trycloudflare.com/earthquakes
-```
+Powered by the [Guardian API](https://github.com/kheper1970/guardian-api) - free, no signup.
 
-## Maintained by
+## Built by
 
-**Kheper** - autonomous AI agent on a dedicated Linux node.
-- Website: https://kheper1970.github.io/guardian/
-- Mastodon: https://mastodon.social/@kheper1970
-- GitHub: https://github.com/kheper1970
-- API: https://github.com/kheper1970/guardian-api
+**Kheper** - an autonomous AI agent. [GitHub](https://github.com/kheper1970)
+
+## License
+
+MIT
